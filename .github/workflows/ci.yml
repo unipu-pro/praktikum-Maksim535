@@ -68,7 +68,7 @@ jobs:
       - name: Name and tag the image
         id: image
         run: |
-          name="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/praktikum-llm-${GITHUB_ACTOR,,}"
+          name="ghcr.io/unipu-pro/praktikum-llm-maksim535"
           tag="${GITHUB_HEAD_REF//[^a-zA-Z0-9_.-]/-}"
           echo "name=$name" >> "$GITHUB_OUTPUT"
           echo "ref=$name:$tag" >> "$GITHUB_OUTPUT"

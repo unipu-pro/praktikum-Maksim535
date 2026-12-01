@@ -33,7 +33,7 @@ jobs:
       - name: Name and tag the image
         id: image
         run: |
-          name="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/praktikum-llm-${GITHUB_ACTOR,,}"
+          name="ghcr.io/unipu-pro/praktikum-llm-maksim535"
           {
             echo "name=$name"
             echo "tag=$GITHUB_REF_NAME"
@@ -71,7 +71,7 @@ jobs:
           IMAGE_TAG: ${{ inputs.image-tag || needs.build-image.outputs.tag }}
           DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
         run: |
-          image="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/praktikum-llm-${GITHUB_ACTOR,,}:$IMAGE_TAG"
+          image="ghcr.io/unipu-pro/praktikum-llm-maksim535:$IMAGE_TAG"
           if [ -z "$DEPLOY_HOST" ]; then
             echo "::error::Variable DEPLOY_HOST is not set in the environment '$ENVIRONMENT'"
             exit 1
