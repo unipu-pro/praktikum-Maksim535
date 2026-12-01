@@ -33,7 +33,7 @@ jobs:
             exit 1
           fi
 
-          name="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/praktikum-llm-${GITHUB_ACTOR,,}"
+          name="ghcr.io/unipu-pro/praktikum-llm-maksim535"
           {
             echo "name=$name"
             echo "tag=$TAG"
