@@ -1,5 +1,24 @@
 # Changelog
 
+## [1.3.0](https://github.com/unipu-pro/praktikum-Maksim535/compare/v1.3.0...v1.3.0) (2026-12-01)
+
+
+### Features
+
+* add Docker Compose and storage verification ([4b85c8c](https://github.com/unipu-pro/praktikum-Maksim535/commit/4b85c8c4f7f6a74f8cfee09826a5c592b5aa036f))
+* package the CLI and publish it to TestPyPI ([0e4bbae](https://github.com/unipu-pro/praktikum-Maksim535/commit/0e4bbae54e2dadbe3b005217430c80b91fcc0d0c))
+
+
+### Bug Fixes
+
+* use fixed Docker image name ([bd90d38](https://github.com/unipu-pro/praktikum-Maksim535/commit/bd90d38d73164acc39dc05e52e8cedb2683adbfb))
+* use fixed Docker image name ([ae05f14](https://github.com/unipu-pro/praktikum-Maksim535/commit/ae05f1400e85aedd938aa99f52be3f639cf81b84))
+
+
+### Continuous Integration
+
+* add release workflow ([00682a3](https://github.com/unipu-pro/praktikum-Maksim535/commit/00682a3594cad0371f57b92021651a65d5eaeb16))
+
 ## [1.3.0](https://github.com/unipu-pro/praktikum-Maksim535/compare/v1.2.0...v1.3.0) (2026-11-04)
 
 
